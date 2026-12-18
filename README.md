@@ -1,9 +1,12 @@
-# Alchemy 2048
+# alchemy-2048
 
-Elements transmute from Earth to the Philosopher's Stone.
+A free, independent browser game. Open `index.html` directly in Chrome, Edge, Firefox, or Safari. No Google Canvas, install, build step, account, or external runtime required.
 
-Built by Shimran Alam with Gemini Canvas. Live and playable.
+## Controls
+Use arrow keys or WASD on desktop, or swipe on touch screens. Your best score is saved locally in this browser.
 
-Play: https://share.gemini.google/qNsVKRob98P7
+## Free browser hosting
+This repository includes a GitHub Actions workflow for GitHub Pages. After this change is merged to `main`, choose **GitHub Actions** under Settings → Pages. The public site will then be available at `https://shimrana00-ux.github.io/alchemy-2048/` once deployment completes.
 
-![Alchemy 2048 demo](demo.svg)
+## Source
+All gameplay, styling, and controls are in the self-contained `index.html` file. No third-party dependencies.
